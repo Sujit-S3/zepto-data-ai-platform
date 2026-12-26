@@ -30,10 +30,15 @@ sns.set_theme(style="whitegrid")
 
 md("""## 1. My Dataset Loading Strategy (single seaborn call)
 
-Per the module requirements, I am calling `sns.load_dataset('titanic')` **exactly once** in this cell. I immediately persist the result to `titanic.csv`. I made sure no other cell or notebook in this module calls `sns.load_dataset` again — my `02_modeling.ipynb` script is strictly programmed to read this CSV instead.""")
+Per the module requirements, I reuse the bundled `titanic.csv` when available for offline reproducibility. If the cache is absent, I call `sns.load_dataset('titanic')` once and persist the result. I made sure no other cell or notebook in this module calls `sns.load_dataset` again — my `02_modeling.ipynb` script is strictly programmed to read this CSV instead.""")
 
-code("""df = sns.load_dataset("titanic")
-df.to_csv("titanic.csv", index=False)
+code("""from pathlib import Path
+cache = Path("titanic.csv")
+if cache.exists():
+    df = pd.read_csv(cache)
+else:
+    df = sns.load_dataset("titanic")
+    df.to_csv(cache, index=False)
 df.head()
 """)
 

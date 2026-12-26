@@ -90,7 +90,7 @@ jupyter nbconvert --to notebook --execute --inplace 01_eda.ipynb
 jupyter nbconvert --to notebook --execute --inplace 02_modeling.ipynb
 ```
 
-My `01_eda.ipynb` calls `sns.load_dataset('titanic')` exactly once and immediately caches it to `titanic.csv`; my `02_modeling.ipynb` reads only that CSV and never reloads from the network. Re-running both notebooks end to end reproduces my `best_pipeline.joblib`.
+My `01_eda.ipynb` uses the bundled `titanic.csv` offline, or calls `sns.load_dataset('titanic')` once to recreate a missing cache; my `02_modeling.ipynb` reads only that CSV and never reloads from the network. Re-running both notebooks end to end reproduces my `best_pipeline.joblib`.
 
 ## 7. How to run my Module 3 (support_assistant)
 
@@ -135,7 +135,7 @@ docker build -t zepto-support -f support_assistant/Dockerfile .
 docker run -p 7860:7860 zepto-support
 ```
 
-**Note:** I haven't run the Docker build locally since I don't have Docker installed on my personal machine, but I set it up to use the standard `python:3.11-slim` base, install the root `requirements.txt`, copy `support_assistant/`'s app code + `docs/`, pre-build the ChromaDB collection, and run via `uvicorn`.
+**Note:** I haven't run the Docker build locally since I don't have Docker installed on my personal machine, but I set it up to use the standard `python:3.12-slim` base, install the root `requirements.txt`, copy `support_assistant/`'s app code + `docs/`, pre-build the ChromaDB collection, and run via `uvicorn`.
 
 ## 12. My Example outputs
 

@@ -102,7 +102,7 @@ curl -X POST http://127.0.0.1:7860/ask -H "Content-Type: application/json" \
   -d '{"query": "How long does delivery take?"}'
 ```
 
-To exercise the (structurally present, non-executed) real-LLM branch I wrote, set `MOCK_LLM=0` and `LLM_API_KEY=<your key>` before starting the server.
+To exercise the (structurally present, non-executed) real-LLM branch I wrote, install the optional OpenAI-compatible client with `python -m pip install openai`, then set `MOCK_LLM=0` and `LLM_API_KEY=<your key>` before starting the server. The automated checks intentionally do not contact an LLM provider.
 
 ## Docker
 
