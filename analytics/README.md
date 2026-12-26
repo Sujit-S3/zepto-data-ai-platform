@@ -1,7 +1,7 @@
 # Module 2 — Analytics (Zepto Data & AI Platform capstone)
 
 I built this module to showcase my full EDA and modeling workflow on the Titanic dataset. 
-I ensured that `sns.load_dataset('titanic')` is called **exactly once**, in my `01_eda.ipynb` notebook, and then immediately persisted to `titanic.csv`. My `02_modeling.ipynb` and every number below is derived strictly from that CSV / the cleaned DataFrame built from it. All the numbers in this README were read directly from my executed notebook outputs (`01_eda.ipynb`, `02_modeling.ipynb`) — I didn't hand-invent any of them.
+The EDA notebook now reuses the bundled `titanic.csv` offline; if the cache is absent, it makes one `sns.load_dataset('titanic')` call and persists the CSV. My `02_modeling.ipynb` and every number below is derived strictly from that CSV / the cleaned DataFrame built from it. All the numbers in this README were read directly from my executed notebook outputs (`01_eda.ipynb`, `02_modeling.ipynb`) — I didn't hand-invent any of them.
 
 ## My Files
 

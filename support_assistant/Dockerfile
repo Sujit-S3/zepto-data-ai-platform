@@ -11,7 +11,7 @@
 # run in this development environment because Docker is not installed on
 # this machine ("docker: command not found"). See README.md for details.
 
-FROM python:3.11-slim
+FROM python:3.12-slim
 
 WORKDIR /app
 

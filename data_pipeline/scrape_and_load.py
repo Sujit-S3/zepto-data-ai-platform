@@ -101,11 +101,14 @@ def scrape_category(category_name: str, category_url: str):
         soup = fetch(page_url)
         pods = soup.find_all("article", class_="product_pod")
         for pod in pods:
-            title = pod.h3.a["title"]
-            price_text = pod.find("p", class_="price_color").get_text(strip=True)
+            title_link = pod.select_one("h3 a")
+            price_p = pod.find("p", class_="price_color")
+            title = title_link.get("title", "") if title_link else ""
+            price_text = price_p.get_text(strip=True) if price_p else ""
             rating_p = pod.find("p", class_="star-rating")
             star_rating_word = rating_p["class"][1] if rating_p and len(rating_p["class"]) > 1 else ""
-            availability_text = pod.find("p", class_="instock availability").get_text(strip=True)
+            availability_p = pod.select_one("p.availability")
+            availability_text = availability_p.get_text(strip=True) if availability_p else ""
             books.append(
                 {
                     "title": title,
@@ -224,7 +227,7 @@ def clean_books(raw_books):
 def build_database(cleaned_books, db_path=DB_PATH):
     """I (re)create data/zepto_books.db from scratch and load the cleaned
     books into a normalized two-table schema that I designed."""
-    os.makedirs(os.path.dirname(db_path), exist_ok=True)
+    os.makedirs(os.path.dirname(os.path.abspath(db_path)), exist_ok=True)
 
     # I want to recreate the DB file from scratch every run to keep things clean.
     if os.path.exists(db_path):

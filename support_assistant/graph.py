@@ -97,7 +97,7 @@ def _get_collection():
 
 def _is_mock_mode() -> bool:
     # I default to mock mode so I don't accidentally incur API costs.
-    return os.environ.get("MOCK_LLM", "1") == "1"
+    return os.environ.get("MOCK_LLM", "1") != "0"
 
 
 # ---------------------------------------------------------------------------
