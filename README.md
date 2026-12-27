@@ -197,3 +197,11 @@ I am very proud of this capstone project! It contains three main modules: a scra
 - a short demo video of the assistant
 
 This was my capstone work, so some parts are still rough.
+
+## Verified walkthrough
+
+The local synthetic-fixture parser test and bundled SQLite query runner were executed against a fresh checkout. The SQL JOIN and pandas merge matched. The second image shows the committed EDA notebook's chart; the [CI run](https://github.com/Sujit-S3/zepto-data-ai-platform/actions/runs/52055909202) executed both notebooks and verified real MiniLM embedding, isolated ChromaDB retrieval and FastAPI response contracts using mock generation only. No live scrape or paid provider calls were made in this walkthrough.
+
+![Actual local SQL query and pandas cross-check](docs/media/sql-evidence.jpg)
+
+![Bundled EDA notebook output showing age distribution and box plot](docs/media/analytics-evidence.jpg)
