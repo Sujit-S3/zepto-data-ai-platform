@@ -1,3 +1,15 @@
+<div align="center">
+
+# 📊 Zepto Data & AI Platform
+
+**Data pipeline · ML modelling · LangGraph RAG support assistant (personal capstone project)**
+
+![Python](https://img.shields.io/badge/Python-111827?style=for-the-badge) ![scikit-learn](https://img.shields.io/badge/scikit-learn-111827?style=for-the-badge) ![LangGraph](https://img.shields.io/badge/LangGraph-111827?style=for-the-badge) ![ChromaDB](https://img.shields.io/badge/ChromaDB-111827?style=for-the-badge)
+
+</div>
+
+---
+
 # Zepto Data & AI Platform
 
 This is my capstone project for the Certificate Program in Artificial Intelligence and Machine Learning. I put a lot of hard work into ensuring it reflects everything I've learned!
@@ -177,3 +189,20 @@ git log --graph --oneline --decorate --all
 ## 15. Final project summary
 
 I am very proud of this capstone project! It contains three main modules: a scrape-to-SQL data pipeline, an analytics pipeline, and a GenAI support assistant. I developed, debugged, and tested all of these components end-to-end, and the results documented here reflect the actual hard work and outputs from my local environment.
+
+---
+
+## 🗺️ Roadmap
+
+- [ ] Add screenshots / short demo GIF to this README
+- [ ] Publish a tagged release with changelog
+- [ ] Expand automated tests around edge cases
+
+## 🤝 Contributing
+
+Issues and pull requests are welcome. Please open an issue first for larger changes, keep claims in docs matched to what the code actually does, and run the test suite before submitting.
+
+## 👤 Author
+
+**Surya Sujit Sanapala** — AI/ML + Full-Stack Developer, B.Tech CSE (Andhra University, 2028)
+[GitHub](https://github.com/Sujit-S3) · [LinkedIn](https://linkedin.com/in/surya-sujit-s-400361381)
