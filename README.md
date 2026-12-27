@@ -190,19 +190,10 @@ git log --graph --oneline --decorate --all
 
 I am very proud of this capstone project! It contains three main modules: a scrape-to-SQL data pipeline, an analytics pipeline, and a GenAI support assistant. I developed, debugged, and tested all of these components end-to-end, and the results documented here reflect the actual hard work and outputs from my local environment.
 
----
 
-## 🗺️ Roadmap
+## What I want to add later
 
-- [ ] Add screenshots / short demo GIF to this README
-- [ ] Publish a tagged release with changelog
-- [ ] Expand automated tests around edge cases
+- cleaner charts in the notebook
+- a short demo video of the assistant
 
-## 🤝 Contributing
-
-Issues and pull requests are welcome. Please open an issue first for larger changes, keep claims in docs matched to what the code actually does, and run the test suite before submitting.
-
-## 👤 Author
-
-**Surya Sujit Sanapala** — AI/ML + Full-Stack Developer, B.Tech CSE (Andhra University, 2028)
-[GitHub](https://github.com/Sujit-S3) · [LinkedIn](https://linkedin.com/in/surya-sujit-s-400361381)
+This was my capstone work, so some parts are still rough.
